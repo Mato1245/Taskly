@@ -1,0 +1,16 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace      # removes spaces at line ends
+      - id: end-of-file-fixer        # makes files end with one newline
+      - id: check-yaml               # catches broken YAML (workflows, dependabot.yml)
+      - id: check-added-large-files  # stops big files being committed by mistake
+      - id: detect-private-key       # stops private keys being committed
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.8.0
+    hooks:
+      - id: ruff                     # finds bugs and unused imports in Python
+        args: [--fix]                # fixes what it safely can
+      - id: ruff-format              # formats Python code consistently
