@@ -1,6 +1,6 @@
 # Taskly
 
-Tasky is a full stack to do app. Users register, log in and manage their own list of tasks in the browser. It is built with FastAPI, PostgreSQL and Jinja2 templates.
+Taskly is a full stack to do app. Users register, log in and manage their own list of tasks in the browser. It is built with FastAPI, PostgreSQL and Jinja2 templates.
 
 ## Features
 
