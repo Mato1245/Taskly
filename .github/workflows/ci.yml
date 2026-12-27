@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   test:                                   # job name; it shows as a check on PRs
-    runs-on: ubuntu-latest                # a fresh Linux computer from GitHub
+    runs-on: ubuntu-24.04                 # keeps Python 3.12.8 available to setup-python
 
     services:                             # extra things running alongside the job
       postgres:
