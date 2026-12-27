@@ -4,8 +4,6 @@ Taskly is a full stack to do app. Users register, log in and manage their own li
 
 **Live demo:** <https://taskly-74bg.onrender.com>
 
-**Demo login:** `demo` / `test1234`
-
 The app runs on Render's free plan, so the first visit after a quiet period can take about a minute to load.
 
 ## Features
@@ -46,7 +44,7 @@ fastapi_project/
 
 Python 3.12 and a running PostgreSQL server.
 
-1. From `fastapi_project`, create a virtual environment and install the packages:
+1. From `Taskly`, create a virtual environment and install the packages:
 
    ```bash
    python3 -m venv venv
