@@ -2,6 +2,12 @@
 
 Taskly is a full stack to do app. Users register, log in and manage their own list of tasks in the browser. It is built with FastAPI, PostgreSQL and Jinja2 templates.
 
+**Live demo:** <https://taskly-74bg.onrender.com>
+
+**Demo login:** `demo` / `test1234`
+
+The app runs on Render's free plan, so the first visit after a quiet period can take about a minute to load.
+
 ## Features
 
 * Register, log in and log out
